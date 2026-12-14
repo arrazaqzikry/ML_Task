@@ -128,9 +128,9 @@ def label_name(v):
 # ---------------------------------------------------------------------------
 def main():
     from pathlib import Path
-    from src.step1_load_corpus import load_version_corpus, resolve_corpus_root
-    from src.step2_vectorize import build_corpus_tf_matrix
-    from src.step3_mi_selection import compute_binary_mi_for_fold, get_fold_top_n_matrices
+    from step1_load_corpus import load_version_corpus, resolve_corpus_root
+    from step2_vectorize import build_corpus_tf_matrix
+    from step3_mi_selection import compute_binary_mi_for_fold, get_fold_top_n_matrices
 
     version, N, demo_fold, n_show = "lemm_stop", 100, 1, 10
 

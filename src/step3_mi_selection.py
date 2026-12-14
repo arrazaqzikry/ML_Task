@@ -4,8 +4,8 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import numpy as np
 
-from src.step1_load_corpus import load_version_corpus, resolve_corpus_root
-from src.step2_vectorize import build_corpus_tf_matrix
+from step1_load_corpus import load_version_corpus, resolve_corpus_root
+from step2_vectorize import build_corpus_tf_matrix
 
 
 def compute_binary_mi_for_fold(
