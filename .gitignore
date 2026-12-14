@@ -3,3 +3,8 @@
 __pycache__/
 *.pyc
 .idea/
+.env
+.vscode/
+__pycache__/
+*.pyc
+.idea/
