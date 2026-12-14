@@ -1,9 +1,12 @@
 from collections import Counter
 from pathlib import Path
+import sys
+# Let `python src\stepN.py` work too: put the project folder on the import path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import re
 import numpy as np
 
-from lingspam_public.src.step1_load_corpus import load_version_corpus, resolve_corpus_root
+from src.step1_load_corpus import load_version_corpus, resolve_corpus_root
 
 TOKEN_PATTERN = re.compile(r"[a-z0-9_']+")
 

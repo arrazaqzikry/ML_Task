@@ -1,17 +1,17 @@
 {
     "git.ignoreLimitWarning": true,
 
-    // The code imports "lingspam_public.src.*", so the folder ABOVE this
-    // workspace (…/src) must be on PYTHONPATH and be the working directory.
-    "python.analysis.extraPaths": ["${workspaceFolder}/.."],
+    // The code imports "src.*", so the project folder itself must be on
+    // PYTHONPATH and be the working directory.
+    "python.analysis.extraPaths": ["${workspaceFolder}"],
     "python.envFile": "${workspaceFolder}/.env",
-    "terminal.integrated.env.windows": { "PYTHONPATH": "${workspaceFolder}/.." },
-    "terminal.integrated.env.osx": { "PYTHONPATH": "${workspaceFolder}/.." },
-    "terminal.integrated.env.linux": { "PYTHONPATH": "${workspaceFolder}/.." },
+    "terminal.integrated.env.windows": { "PYTHONPATH": "${workspaceFolder}" },
+    "terminal.integrated.env.osx": { "PYTHONPATH": "${workspaceFolder}" },
+    "terminal.integrated.env.linux": { "PYTHONPATH": "${workspaceFolder}" },
 
-    // Code Runner (Run ▶ button): run the file as a module from the parent folder
+    // Code Runner (Run ▶ button): run the file as a module from the project folder
     "code-runner.executorMap": {
-        "python": "cd \"$workspaceRoot\\..\" && python -u -m lingspam_public.src.$fileNameWithoutExt"
+        "python": "cd \"$workspaceRoot\" && python -u -m src.$fileNameWithoutExt"
     },
     "code-runner.fileDirectoryAsCwd": false
 }

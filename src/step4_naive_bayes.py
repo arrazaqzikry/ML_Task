@@ -9,6 +9,10 @@ Run from the project root:
     python src/step4_naive_bayes.py
 """
 import numpy as np
+import sys
+from pathlib import Path
+# Let `python src\stepN.py` work too: put the project folder on the import path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 HAM, SPAM = 0, 1
 LAMBDAS = (1, 9, 99)
@@ -124,9 +128,9 @@ def label_name(v):
 # ---------------------------------------------------------------------------
 def main():
     from pathlib import Path
-    from lingspam_public.src.step1_load_corpus import load_version_corpus, resolve_corpus_root
-    from lingspam_public.src.step2_vectorize import build_corpus_tf_matrix
-    from lingspam_public.src.step3_mi_selection import compute_binary_mi_for_fold, get_fold_top_n_matrices
+    from src.step1_load_corpus import load_version_corpus, resolve_corpus_root
+    from src.step2_vectorize import build_corpus_tf_matrix
+    from src.step3_mi_selection import compute_binary_mi_for_fold, get_fold_top_n_matrices
 
     version, N, demo_fold, n_show = "lemm_stop", 100, 1, 10
 
