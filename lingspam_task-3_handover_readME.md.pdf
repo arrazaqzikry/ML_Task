@@ -1,0 +1,22 @@
+# Ling-Spam Naive Bayes Spam Filtering — Task 3 Handover & Evaluation Guide
+
+## Overview
+Task 3 implements the cost-sensitive evaluation metrics ($W_{acc}$, Spam Precision $P$, Spam Recall $R$, and Total Cost Ratio $TCR_{\lambda}$) with 10-fold micro-averaging and edge-case handling, ready for Task 4 (Experiments 1–4).
+
+## Updated Folder Structure
+```text
+ML_Task/
+├── data/
+│   ├── bare/
+│   ├── lemm/
+│   ├── lemm_stop/
+│   └── stop/
+├── src/
+│   ├── step1_load_corpus.py
+│   ├── step2_vectorize.py
+│   ├── step3_mi_selection.py
+│   ├── step4_naive_bayes.py
+│   └── step5_evaluation.py          <- NEW (Task 3)
+├── lingspam_task-1_handover_readME.md
+├── lingspam_task-2_handover_readME.md
+└── lingspam_task-3_handover_readME.md <- NEW (Task 3)
